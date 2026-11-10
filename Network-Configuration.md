@@ -15,6 +15,7 @@ SID_LIST_LISTENER = (SID_LIST = (SID_DESC = (GLOBAL_DBNAME = ORCL_STBY2)(ORACLE_
 Stop and start listener on Standby:
 
 lsnrctl stop
+
 lsnrctl start
 
 
