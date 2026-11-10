@@ -5,3 +5,4 @@
 * [[Adding Redo log Groups]]
 * [[Destination Configuration]]
 * [[FAL Server]]
+* [[Final Check, Open Read-Only mode]]
