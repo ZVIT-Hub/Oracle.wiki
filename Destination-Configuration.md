@@ -20,4 +20,6 @@ Activating the log transportation:
 
 ALTER SYSTEM SET LOG_ARCHIVE_DEST_STATE_3=ENABLE SCOPE=BOTH;
 
+Monitoring alert.log
+
 
