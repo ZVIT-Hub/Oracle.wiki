@@ -12,7 +12,7 @@ vi $ORACLE_HOME/dbs/initORCL_STBY2.ora
 
 db_name=ORCL
 
-db_block_size=8192
+db_unique_name=ORCL_STBY2
 
 Save file and exit
 
