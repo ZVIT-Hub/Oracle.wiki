@@ -10,3 +10,9 @@ Checking Instance status:
 select database_role, open_mode from v$database;
 
 It should show that stage is MOUNTED and role is PHYSICAL STANDBY
+
+Activating first attempt of MRP0 process:
+
+ALTER DATABASE RECOVER MANAGED STANDBY DATABASE DISCONNECT FROM SESSION;
+
+Monitoring Alert.log
