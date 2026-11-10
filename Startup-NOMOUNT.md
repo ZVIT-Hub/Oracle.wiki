@@ -20,6 +20,9 @@ sqlplus / as sysdba
 
 STARTUP NOMOUNT
 
+Switching to Primary and setting Log Archive Configuration, adding our Standby's Unique Name into the list of allowed list:
+
+ALTER SYSTEM SET LOG_ARCHIVE_CONFIG='DG_CONFIG=(ORCL_PRMS,ORCL_STBY,ORCL_STBY2)' SCOPE=BOTH;
 
 
 
